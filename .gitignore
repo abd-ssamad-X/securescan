@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+report.json
+report.html
+scan-report.json
+scan-report.html
+.pytest_cache/
